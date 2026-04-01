@@ -1,0 +1,86 @@
+.dashboard {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.heading {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+
+.transaction-box {
+  margin-bottom: 30px;
+  padding: 20px;
+
+  background: #ffffff;
+  border: 1px solid #242424;
+  border-radius: 12px;
+  color: white;
+}
+
+.transaction-box input,
+.transaction-box select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+
+  background: #111;
+  border: 1px solid #242424;
+  border-radius: 8px;
+  color: white;
+}
+
+
+.transaction-box button {
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+
+  background: white;
+  color: black;
+
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+
+.card {
+  padding: 20px;
+
+  background: #161616;
+  border: 1px solid #242424;
+  border-radius: 12px;
+
+  transition: 0.2s;
+}
+
+.card:hover {
+  border-color: #333;
+  transform: translateY(-2px);
+}
+
+
+.label {
+  font-size: 12px;
+  color: #888;
+}
+
+.value {
+  font-size: 24px;
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+.green { color: #4ade80; }
+.red { color: #f87171; }
+.blue { color: #60a5fa; }
+.yellow { color: #facc15; }

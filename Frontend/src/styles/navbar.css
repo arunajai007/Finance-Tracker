@@ -1,0 +1,36 @@
+.navbar {
+  height: 60px;
+  padding: 0 30px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: rgba(13,13,13,0.8);
+  backdrop-filter: blur(10px);
+
+  border-bottom: 1px solid #1f1f1f;
+}
+
+.nav-left {
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.nav-right button {
+  margin-left: 12px;
+  padding: 7px 14px;
+
+  background: #111;
+  border: 1px solid #1f1f1f;
+  color: #aaa;
+
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.nav-right button:hover {
+  color: white;
+  border-color: #333;
+}
